@@ -1,0 +1,31 @@
+# --- Python / Django (Backend) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+db.sqlite3
+media/
+staticfiles/
+
+# --- uv (Python Package Manager) ---
+# uv.lock은 협업을 위해 포함시키고, 가상환경 디렉토리만 제외합니다.
+.venv/
+
+# --- Node.js / Next.js (Frontend) ---
+node_modules/
+.next/
+out/
+build/
+.pnpm-debug.log
+.env*.local
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# --- Docker ---
+.docker/
