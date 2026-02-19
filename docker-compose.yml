@@ -1,0 +1,16 @@
+services:
+    db:
+        image: postgres:15-alpine
+        container_name: lionhelper_db
+        restart: always
+        environment:
+            POSTGRES_DB: lionhelper
+            POSTGRES_USER: liklion
+            POSTGRES_PASSWORD: ajttk2021!
+        ports:
+            - "5432:5432"
+        volumes:
+            - postgres_data:/var/lib/postgresql/data
+
+volumes:
+    postgres_data:
