@@ -1,0 +1,50 @@
+.
+├── README.md
+├── components.json
+├── current_frontend_project_folder.txt
+├── eslint.config.mjs
+├── next-env.d.ts
+├── next.config.mjs
+├── node_modules
+│   ├── @tanstack
+│   │   └── react-query -> ../.pnpm/@tanstack+react-query@5.90.21_react@18.3.1/node_modules/@tanstack/react-query
+│   ├── @types
+│   │   ├── node -> ../.pnpm/@types+node@20.19.33/node_modules/@types/node
+│   │   ├── react -> ../.pnpm/@types+react@18.3.28/node_modules/@types/react
+│   │   └── react-dom -> ../.pnpm/@types+react-dom@18.3.7_@types+react@18.3.28/node_modules/@types/react-dom
+│   ├── axios -> .pnpm/axios@1.13.5/node_modules/axios
+│   ├── class-variance-authority -> .pnpm/class-variance-authority@0.7.1/node_modules/class-variance-authority
+│   ├── clsx -> .pnpm/clsx@2.1.1/node_modules/clsx
+│   ├── eslint -> .pnpm/eslint@9.39.2_jiti@1.21.7/node_modules/eslint
+│   ├── eslint-config-next -> .pnpm/eslint-config-next@16.1.6_@typescript-eslint+parser@8.56.0_eslint@9.39.2_jiti@1.21.7__t_6830705f0ca118d33d1d6567cf1f82bd/node_modules/eslint-config-next
+│   ├── eslint-config-prettier -> .pnpm/eslint-config-prettier@10.1.8_eslint@9.39.2_jiti@1.21.7_/node_modules/eslint-config-prettier
+│   ├── lucide-react -> .pnpm/lucide-react@0.574.0_react@18.3.1/node_modules/lucide-react
+│   ├── next -> .pnpm/next@14.2.35_@babel+core@7.29.0_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/next
+│   ├── postcss -> .pnpm/postcss@8.5.6/node_modules/postcss
+│   ├── prettier -> .pnpm/prettier@3.8.1/node_modules/prettier
+│   ├── prettier-plugin-tailwindcss -> .pnpm/prettier-plugin-tailwindcss@0.7.2_prettier@3.8.1/node_modules/prettier-plugin-tailwindcss
+│   ├── react -> .pnpm/react@18.3.1/node_modules/react
+│   ├── react-dom -> .pnpm/react-dom@18.3.1_react@18.3.1/node_modules/react-dom
+│   ├── tailwind-merge -> .pnpm/tailwind-merge@3.5.0/node_modules/tailwind-merge
+│   ├── tailwindcss -> .pnpm/tailwindcss@3.4.19/node_modules/tailwindcss
+│   ├── tailwindcss-animate -> .pnpm/tailwindcss-animate@1.0.7_tailwindcss@3.4.19/node_modules/tailwindcss-animate
+│   └── typescript -> .pnpm/typescript@5.9.3/node_modules/typescript
+├── package.json
+├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+├── postcss.config.mjs
+├── src
+│   ├── app
+│   │   ├── favicon.ico
+│   │   ├── fonts
+│   │   │   ├── GeistMonoVF.woff
+│   │   │   └── GeistVF.woff
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   └── lib
+│       └── utils.ts
+├── tailwind.config.ts
+└── tsconfig.json
+
+29 directories, 19 files

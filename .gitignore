@@ -1,31 +1,35 @@
-# --- Python / Django (Backend) ---
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-.env
-db.sqlite3
-media/
-staticfiles/
-
-# --- uv (Python Package Manager) ---
-# uv.lock은 협업을 위해 포함시키고, 가상환경 디렉토리만 제외합니다.
-.venv/
-
-# --- Node.js / Next.js (Frontend) ---
-node_modules/
-.next/
-out/
-build/
-.pnpm-debug.log
-.env*.local
-
-# --- IDE / OS ---
+# --- System / IDE (macOS 특화) ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
 .vscode/
 .idea/
-.DS_Store
-Thumbs.db
 *.swp
+*.log
+
+# --- Python / Django (Backend) ---
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# --- Node.js / Next.js (Frontend) ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.pnpm-debug.log
+
+# --- 환경 변수 (보안 핵심: 절대 커밋 금지) ---
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env*
 
 # --- Docker ---
 .docker/
