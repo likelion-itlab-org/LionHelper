@@ -1,0 +1,11 @@
+from django.apps import AppConfig
+
+
+class NoticesConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "apps.notices"
+    label = "notices"
+    verbose_name = "공지사항"
+
+    def ready(self):
+        import apps.notices.signals  # noqa: F401
