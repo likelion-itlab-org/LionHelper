@@ -3,8 +3,10 @@ from django.urls import path, include
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("api/notices/", include("apps.notices.urls")),
-    path("api/curriculum/", include("apps.curriculum.urls")),
-    path("api/operations/", include("apps.operations.urls")),
-    path("api/staff/", include("apps.staff.urls")),
+    # v1 API 엔드포인트
+    path("api/v1/auth/", include("apps.accounts.urls")),
+    path("api/v1/", include("apps.notices.urls")),
+    path("api/v1/", include("apps.curriculum.urls")),
+    path("api/v1/", include("apps.operations.urls")),
+    path("api/v1/", include("apps.staff.urls")),
 ]
