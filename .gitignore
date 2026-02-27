@@ -10,12 +10,12 @@ Thumbs.db
 *.log
 
 # --- Python / Django (Backend) ---
-backend/.venv/
-backend/__pycache__/
-backend/*.py[cod]
-backend/db.sqlite3
-backend/media/
-backend/staticfiles/
+.venv
+__pycache__
+*.py[cod]
+db.sqlite3
+media
+staticfiles
 
 # --- Node.js / Next.js (Frontend) ---
 frontend/node_modules/
