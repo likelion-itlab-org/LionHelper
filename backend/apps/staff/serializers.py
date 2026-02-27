@@ -13,3 +13,4 @@ class AttendanceLogSerializer(serializers.ModelSerializer):
             "check_out_at",
             "status",
         )
+        read_only_fields = ("user",)

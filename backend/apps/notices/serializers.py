@@ -13,7 +13,7 @@ from .models import Notice, NoticeFile, NoticeLink, NoticeRead
 MAX_FILES_PER_NOTICE = 10
 MAX_FILE_SIZE_BYTES = 1024 * 1024 * 1024  # 1GB
 ALLOWED_EXTENSIONS = frozenset(
-    {"pdf", "doc", "docx", "xls", "xlsx", "ppt", "pptx", "hwp", "jpg", "jpeg", "png", "gif", "zip"}
+    {"pdf", "pptx", "xlsx", "hwp", "docx", "hwpx", "csv", "zip"}
 )
 
 
